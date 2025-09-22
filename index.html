@@ -574,6 +574,9 @@ figcaption {
                <a href="#structure_of_java">Structure of Java</a> 
                 <a href="#statement_to_print_data">Statement To Print Data</a> 
                  <a href="#main_method">Main Method</a> 
+                 <a href="#comments">Comments</a> 
+                  <a href="#tokens">Tokens</a> 
+
             
 
 <!-- //////////////////////////////////////////////////////////////////////////// -->
@@ -668,6 +671,16 @@ figcaption {
         <p>Assembly-level language uses <u>mnemonics</u> (short words like ADD, SUB, MOV) instead of binary, but still requires an <u> to translate it.</u></p>
     </details>
 </li>
+
+
+<li><span class="section-title">10. How do tokens help in compiler error messages?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>Errors often mention the <u><b>unexpected token</b></u>, guiding developers to fix <u><b>syntax issues</b></u>. Example: System.out.println("Hi") → Error: ';' expected (missing punctuator token).</p>
+    </details>
+</li>
+
+
 
 <li><span class="section-title">5. What is a high-level language?</span>
     <details>
@@ -789,7 +802,12 @@ figcaption {
         <p>A functional language is based on <u>mathematical functions</u> (e.g., Haskell, Lisp).</p>
     </details>
 </li>
-
+<li><span class="section-title">6. Define functional programming language with an example.</span>
+    <details>
+        <summary>Answer</summary>
+        <p>A functional language is based on <u>mathematical functions</u> (e.g., Haskell, Lisp).</p>
+    </details>
+</li>
 <li><span class="section-title">7. Which is faster: compiled or interpreted language? Why?</span>
     <details>
         <summary>Answer</summary>
@@ -930,6 +948,16 @@ figcaption {
         <p><b><u>JIT</u></b> compiles <b><u>bytecode into machine code at runtime</u></b>, making execution <b><u>faster</u></b>.</p>
     </details>
 </li>
+
+<li><span class="section-title">10. How do tokens help in compiler error messages?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>Errors often mention the <u><b>unexpected token</b></u>, guiding developers to fix <u><b>syntax issues</b></u>. Example: System.out.println("Hi") → Error: ';' expected (missing punctuator token).</p>
+    </details>
+</li>
+
+
+
 
 <li><span class="section-title">11. Differentiate between declarative and imperative programming.</span>
     <details>
@@ -3161,28 +3189,703 @@ java -agentlib:jdwp,transport=dt_socket,server=y,suspend=y,address=*:5005 -jar a
     <p>Tools and agents can instrument or load classes before main runs (via <b>premain</b> / <b>agentmain</b>). Agents can modify bytecode or set up environment so main runs under <b><u>instrumentation</u></b>. This is how profilers, APMs, or test coverage tools hook into application startup.</p>
   </details>
 </li>
+</ul>
 
 
 
+<!-- /////////////////////////////////////////////////////////////////////////// -->
+
+<!-- comments -->
+
+  <h1 id="comments"  style="color: rgb(164, 118, 233); font-size: 40px;">Comments</h1> 
+
+  <ul>
+        
+    <li>
+  <span class="section-title">Notes?</span>
+  <details>
+    <summary>Check Notes</summary>
+    <p>Here is the explanation image for better understanding:</p>
+
+    <div class="image-container" id="imageContainer">
+      <img class="zoom-target" src="comments/comt _pg1.jpg" alt="Note Image"> 
+        
+    </div>
+
+    <figcaption>Figure: Concept Illustration</figcaption>
+
+    <div class="zoom-buttons">
+      <button onclick="zoomOut()">Zoom Out</button>
+      <button onclick="zoomIn()">Zoom In</button>
+    </div>
+  </details>
+</li>
+
+  <h1 id="sectionQuestionEasy">Easy Question</h1>  
+
+  <li><span class="section-title">1. What is a comment in Java?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>A comment is a piece of text in Java code that is <u><b>ignored by the compiler</b></u> and is meant for <u><b>human understanding</b></u>.</p>
+        <pre><code>// This is a single-line comment
+System.out.println("Hello World"); // prints message</code></pre>
+    </details>
+</li>
+
+<li><span class="section-title">2. What are the three types of comments in Java?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>
+            1. <u><b>Single-line comment</b></u> (//) <br>
+            2. <u><b>Multi-line comment</b></u> (/* ... */) <br>
+            3. <u><b>Documentation comment</b></u> (/** ... */)
+        </p>
+        <pre><code>// Single-line
+/* Multi-line */
+/** Documentation comment */</code></pre>
+    </details>
+</li>
+
+<li><span class="section-title">3. How do you write a single-line comment?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>By using <u><b>two slashes (//)</b></u>. Everything after // on that line is <u><b>ignored</b></u>.</p>
+        <pre><code>// Print welcome message
+System.out.println("Welcome!");</code></pre>
+    </details>
+</li>
+
+<li><span class="section-title">4. How do you write a multi-line comment?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>By wrapping text between <u><b>/*</b></u> and <u><b>*/</b></u>.</p>
+        <pre><code>/*
+This is a multi-line comment
+It can span across multiple lines
+*/
+System.out.println("Multi-line demo");</code></pre>
+    </details>
+</li>
+
+<li><span class="section-title">5. What is a documentation comment in Java?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>A documentation comment starts with <u><b>/**</b></u> and is used to <u><b>generate API documentation</b></u> with <u><b>Javadoc</b></u>.</p>
+        <pre><code>/**
+ * This class represents a Student.
+ */
+public class Student {}</code></pre>
+    </details>
+</li>
+
+<li><span class="section-title">6. Do comments affect program execution?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>No</b></u>. Comments are <u><b>ignored by the compiler</b></u> and do not affect <u><b>execution</b></u>.</p>
+        <pre><code>// This line does nothing
+System.out.println("Executed only this line");</code></pre>
+    </details>
+</li>
+
+<li><span class="section-title">7. Can you place comments inside code statements?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>Yes</b></u>, but they should not break the <u><b>syntax</b></u>.</p>
+        <pre><code>System.out.println(/* inline comment */ "Hello");</code></pre>
+    </details>
+</li>
+
+<li><span class="section-title">8. Can you nest comments in Java?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>No</b></u>. <u><b>Nested comments</b></u> are not allowed.</p>
+        <pre><code>/* Outer /* Inner */ Comment */   // ❌ Invalid</code></pre>
+    </details>
+</li>
+
+<li><span class="section-title">9. Which comment type is most often used for short explanations?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>Single-line comments</b></u> (//) are best for <u><b>short notes</b></u>.</p>
+        <pre><code>// Adding two numbers
+int sum = a + b;</code></pre>
+    </details>
+</li>
+
+<li><span class="section-title">10. What tool uses documentation comments?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>The <u><b>Javadoc tool</b></u> processes <u><b>documentation comments</b></u> to generate <u><b>HTML documentation</b></u>.</p>
+        <pre><code>javadoc MyClass.java</code></pre>
+    </details>
+</li>
+
+
+   <!-- medium questions -->
+        <h1 id="sectionQuestionMedium">Medium Question</h1>
+
+        <li><span class="section-title">1. Why are comments important in programming?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>They improve <u><b>readability</b></u>, help in <u><b>maintenance</b></u>, and provide <u><b>context</b></u> for other developers.</p>
+        <pre><code>// Calculates the factorial of a number</code></pre>
+    </details>
+</li>
+
+<li><span class="section-title">2. How does Javadoc differ from normal comments?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>Javadoc</b></u> (/** ... */) can <u><b>generate API documentation</b></u>, while <u><b>normal comments</b></u> (// or /* ... */) are only for <u><b>code readability</b></u>.</p>
+        <pre><code>/**
+ * @param a First number
+ * @param b Second number
+ * @return Sum of a and b
+ */
+public int add(int a, int b) { return a + b; }</code></pre>
+    </details>
+</li>
+
+<li><span class="section-title">3. Can we use comments to temporarily disable code?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>Yes</b></u>, by commenting out code during <u><b>debugging</b></u>.</p>
+        <pre><code>// System.out.println("Debugging line");</code></pre>
+    </details>
+</li>
+
+<li><span class="section-title">4. What is a common misuse of comments?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>Writing <u><b>obvious comments</b></u> that do not add <u><b>value</b></u>.</p>
+        <pre><code>// ❌ Bad:
+ // Declare an integer variable
+ int x = 10;
+
+ // ✅ Good:
+ // Stores user age in years
+ int age = 10;</code></pre>
+    </details>
+</li>
+
+<li><span class="section-title">5. How can comments improve teamwork in coding?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>They provide <u><b>context</b></u> so other developers can <u><b>understand logic quickly</b></u> without re-analyzing code.</p>
+    </details>
+</li>
+
+<li><span class="section-title">6. Can documentation comments include HTML tags?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>Yes</b></u>, basic <u><b>HTML tags</b></u> like &lt;b&gt;, &lt;i&gt;, &lt;p&gt; are supported inside Javadoc.</p>
+        <pre><code>/**
+ * <b>multiply</b> method returns product of two numbers.
+ */</code></pre>
+    </details>
+</li>
+
+<li><span class="section-title">7. How can you generate Javadoc for a package?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>By running the <u><b>javadoc command</b></u> on the <u><b>package</b></u>.</p>
+        <pre><code>javadoc -d docs mypackage/*.java</code></pre>
+    </details>
+</li>
+
+<li><span class="section-title">8. What is the performance impact of comments?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>None</b></u>. Comments are <u><b>removed during compilation</b></u>.</p>
+    </details>
+</li>
+
+<li><span class="section-title">9. Why should you avoid excessive comments?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>Too many comments can cause <u><b>clutter</b></u> and reduce <u><b>readability</b></u>. Better to write <u><b>self-explanatory code</b></u>.</p>
+    </details>
+</li>
+
+<li>
+  <span class="section-title">10. Can comments explain algorithm complexity?</span>
+  <details>
+    <summary>Answer</summary>
+    <p><u><b>Yes</b></u>, good practice is to document <u><b>time/space complexity</b></u>.</p>
+    <pre><code>// O(n) time complexity
+for(int i = 0; i < n; i++) {
+    // loop body
+}
+</code></pre>
+  </details>                           
+</li>
+
+ 
+
+       <!-- hardquestions -->
+       <h1 id="sectionQuestionHard">Hard Question</h1>  
+
+         <li><span class="section-title">1. How are comments treated in Java bytecode?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>Comments are completely removed by the compiler and do not appear in the bytecode.</p>
+        <p>javap -c MyClass</p>
+        <p>(No comments will appear.)</p>   
+    </details>   
+</li> 
+
+<li><span class="section-title">1. How are comments treated in Java bytecode?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>Comments are completely <u><b>removed by the compiler</b></u> and do not appear in the bytecode.</p>
+        <p>javap -c MyClass</p>
+        <p>(<u><b>No comments will appear</b></u>.)</p>   
+    </details>   
+</li>
+
+<li><span class="section-title">2. How can poorly written comments harm software projects?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>They can <u><b>mislead</b></u> if <u><b>outdated</b></u>, cause <u><b>confusion</b></u>, and increase <u><b>maintenance cost</b></u>.</p>   
+    </details>   
+</li>
+
+<li><span class="section-title">3. Should comments be used instead of good variable names?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>No. Prefer <u><b>self-explanatory code</b></u> over relying on comments.</p>
+        <p>// Bad<br>
+        int d; // <u><b>days since birth</b></u></p>
+        <p>// Good<br>
+        int daysSinceBirth;</p>
+    </details>   
+</li>
+
+<li><span class="section-title">4. What are annotation-based alternatives to comments?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>Java provides <u><b>annotations</b></u> (<b>@Override</b>, <b>@Deprecated</b>, <b>@FunctionalInterface</b>) which are better than comments in many cases because they are <u><b>compiler-recognized</b></u>.</p>
+    </details>   
+</li>
+
+<li><span class="section-title">5. How do documentation comments support APIs?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>They generate <u><b>standardized documentation</b></u> that external developers can use without reading the source code.</p>
+    </details>   
+</li>
+
+<li><span class="section-title">6. How should you document exceptions in Java?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>By using <u><b>@throws</b></u> or <u><b>@exception</b></u> in Javadoc.</p>
+        <p>
+        /**
+         * @throws <u><b>IllegalArgumentException</b></u> if number is negative
+         */<br>
+        public void check(int num) { ... }
+        </p>
+    </details>   
+</li>
+
+<li><span class="section-title">7. Why should comments be updated with code changes?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>Outdated comments</b></u> are worse than no comments because they provide <u><b>false information</b></u>.</p>
+    </details>   
+</li>
+
+<li><span class="section-title">8. How can Javadoc tags improve maintainability?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>Tags like <u><b>@param</b></u>, <u><b>@return</b></u>, <u><b>@see</b></u> create <u><b>structured documentation</b></u>, making APIs <u><b>easier to use</b></u>.</p>
+        <p>
+        /**
+         * @param <u><b>name</b></u> User’s name
+         * @return <u><b>greeting message</b></u>
+         */
+        </p>
+    </details>   
+</li>
+
+<li><span class="section-title">9. How do companies enforce comment quality?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>Through <u><b>code reviews</b></u>, <u><b>linting tools</b></u> (e.g., Checkstyle, SonarQube), and <u><b>documentation guidelines</b></u>.</p>
+    </details>   
+</li>
+
+<li><span class="section-title">10. What is the difference between comments and logging?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>Comments</b></u> → compile-time only, ignored by JVM</p>
+        <p><u><b>Logging</b></u> → runtime messages used for <u><b>debugging/monitoring</b></u></p>
+        <p>// Comment explaining code<br>
+        logger.info("Application started"); // <u><b>Logging</b></u></p>
+    </details>   
+</li>
+
+</ul>  
 
 
 
-
-
-
-
-
-
-
-
-
-
-
- </ul>
-
-
+<!-- ///////////////////////////////////////////////////////// -->
+ <!-- tokens -->
   
-<script>
+     <h1 id="tokens"  style="color: rgb(164, 118, 233); font-size: 40px;">Tokens</h1> 
+
+  <ul>
+        
+    <li>
+  <span class="section-title">Notes?</span>
+  <details>
+    <summary>Check Notes</summary>
+    <p>Here is the explanation image for better understanding:</p>
+
+    <div class="image-container" id="imageContainer">
+      <img class="zoom-target" src="tokens/tokpg1.jpg" alt="Note Image"> 
+        <img class="zoom-target" src="tokens/tokpg2.jpg" alt="Note Image">  
+         <img class="zoom-target" src="tokens/tokpg3.jpg" alt="Note Image"> 
+        <img class="zoom-target" src="tokens/tokpg4.jpg" alt="Note Image">  
+         <img class="zoom-target" src="tokens/tokpg5.jpg" alt="Note Image"> 
+        <img class="zoom-target" src="tokens/tokpg6.jpg" alt="Note Image">  
+         <img class="zoom-target" src="tokens/tokpg7.jpg" alt="Note Image">   
+        
+    </div>
+
+    <figcaption>Figure: Concept Illustration</figcaption>
+
+    <div class="zoom-buttons">
+      <button onclick="zoomOut()">Zoom Out</button>
+      <button onclick="zoomIn()">Zoom In</button>
+    </div>
+  </details>
+</li>
+
+  <h1 id="sectionQuestionEasy">Easy Question</h1>  
+      
+
+  <li><span class="section-title">1. What are Java tokens?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>Tokens</b></u> are the <u><b>smallest units of a Java program</b></u> that the compiler can understand.</p>
+        <p>Examples: <u><b>keywords</b></u>, <u><b>identifiers</b></u>, <u><b>operators</b></u>, etc.</p>
+        <p>
+        int age = 20;  <br>
+        // int → <u><b>keyword token</b></u><br>
+        // age → <u><b>identifier token</b></u><br>
+        // = → <u><b>operator token</b></u><br>
+        // 20 → <u><b>literal token</b></u><br>
+        // ; → <u><b>punctuator token</b></u>
+        </p>
+    </details>   
+</li>
+
+<li><span class="section-title">2. What are the main types of tokens in Java?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>Keywords</b></u>, <u><b>Identifiers</b></u>, <u><b>Literals</b></u>, <u><b>Operators</b></u>, <u><b>Punctuators</b></u>, and <u><b>Whitespace</b></u>.</p>
+    </details>   
+</li>
+
+<li><span class="section-title">3. What is a keyword token?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>A <u><b>keyword</b></u> is a <u><b>reserved word</b></u> with a <u><b>special meaning</b></u> in Java.</p>
+        <p>
+        public class Example { }  // 'public' and 'class' are <u><b>keyword tokens</b></u>
+        </p>
+    </details>   
+</li>
+
+<li><span class="section-title">4. What is an identifier token?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>Identifiers</b></u> are <u><b>names given to variables, classes, and methods</b></u>.</p>
+        <p>
+        int studentAge = 25;  // 'studentAge' is an <u><b>identifier token</b></u>
+        </p>
+    </details>   
+</li>
+
+<li><span class="section-title">5. What are literal tokens?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>Literals</b></u> are <u><b>constant values</b></u> like numbers, characters, or strings.</p>
+        <p>
+        int number = 100;    // 100 is an <u><b>integer literal</b></u><br>
+        String name = "Java";  // "Java" is a <u><b>string literal</b></u>
+        </p>
+    </details>   
+</li>
+
+<li><span class="section-title">6. What are operator tokens?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>Operators</b></u> perform <u><b>operations on variables or values</b></u>.</p>
+        <p>
+        int sum = a + b;  // '+' is an <u><b>operator token</b></u>
+        </p>
+    </details>   
+</li>
+
+<li><span class="section-title">7. What are punctuator tokens?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>Punctuators</b></u> are <u><b>symbols that organize program structure</b></u> like ';', '{}', '()'.</p>
+        <p>
+        System.out.println("Hello"); // ';' is a <u><b>punctuator token</b></u>
+        </p>
+    </details>   
+</li>
+
+<li><span class="section-title">8. Why is whitespace considered a token?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>Whitespace</b></u> separates tokens but is <u><b>ignored by the compiler</b></u> beyond separation.</p>
+        <p>
+        int age=20;   // valid<br>
+        int age = 20; // also valid (extra spaces)
+        </p>
+    </details>   
+</li>
+
+<li><span class="section-title">9. Can we use keywords as identifiers?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>No. <u><b>Keywords cannot be used as variable names</b></u>.</p>
+        <p>❌ Invalid:<br>
+        int class = 5;
+        </p>
+    </details>   
+</li>
+
+<li><span class="section-title">10. What happens if we forget a semicolon?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>Punctuators</b></u> like semicolons mark <u><b>statement end</b></u>. Missing them causes <u><b>compilation errors</b></u>.</p>
+        <p>
+        System.out.println("Hello")  // Error: Missing ';'
+        </p>
+    </details>   
+</li>
+    
+
+      <!-- medium questions -->
+        <h1 id="sectionQuestionMedium">Medium Question</h1>
+
+        <li><span class="section-title">1. How does the Java compiler use tokens?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>The compiler <u><b>breaks code into tokens</b></u> during <u><b>lexical analysis</b></u>, making it easier to <u><b>parse</b></u>.</p>
+    </details>   
+</li>
+
+<li><span class="section-title">2. What is the difference between identifiers and keywords?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>Identifiers</b></u> → <u><b>user-defined names</b></u></p>
+        <p><u><b>Keywords</b></u> → <u><b>reserved words with predefined meaning</b></u></p>
+        <p>
+        int marks = 90;  <br>
+        // int → <u><b>keyword</b></u><br>
+        // marks → <u><b>identifier</b></u>
+        </p>
+    </details>   
+</li>
+
+<li><span class="section-title">3. Can identifiers start with digits?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>No. <u><b>Identifiers must start with a letter, underscore, or dollar sign</b></u>.</p>
+        <p>❌ Invalid:<br>
+        int 1num;</p>
+        <p>✅ Valid:<br>
+        int num1;</p>
+    </details>   
+</li>
+
+<li><span class="section-title">4. What are escape sequence literals?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>Special literal tokens</b></u> representing characters like newline <b>\n</b> or tab <b>\t</b>.</p>
+        <p>
+        System.out.println("Hello\nWorld");  <br>
+        // Output:<br>
+        // Hello<br>
+        // World
+        </p>
+    </details>   
+</li>
+
+<li><span class="section-title">5. How do operators differ from punctuators?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>Operators</b></u> perform <u><b>actions</b></u>, <br>
+        <u><b>Punctuators</b></u> define <u><b>structure</b></u>.</p>
+        <p>
+        int x = (a + b);  <br>
+        // '+' → <u><b>operator</b></u><br>
+        // '(' and ')' → <u><b>punctuators</b></u>
+        </p>
+    </details>   
+</li>
+
+<li><span class="section-title">6. Are string literals mutable?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>No. <u><b>String literals</b></u> are stored in the <u><b>string pool</b></u> and are <u><b>immutable</b></u>.</p>
+    </details>   
+</li>
+
+<li><span class="section-title">7. Can whitespace be placed anywhere?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>Whitespace</b></u> can appear between tokens but <u><b>not inside tokens</b></u>.</p>
+        <p>❌ Invalid:<br>
+        int num ber = 5; // Error</p>
+    </details>   
+</li>
+
+<li><span class="section-title">8. What are boolean literals in Java?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>Boolean literals</b></u> are only <b>true</b> and <b>false</b>.</p>
+        <p>
+        boolean flag = true;
+        </p>
+    </details>   
+</li>
+
+<li><span class="section-title">9. Why is null considered a literal?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>null</b></u> represents the <u><b>absence of value</b></u> and is a <u><b>literal</b></u> in Java.</p>
+        <p>
+        String name = null;
+        </p>
+    </details>   
+</li>
+
+<li><span class="section-title">10. How do comments relate to tokens?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>Comments</b></u> are <u><b>ignored by the compiler</b></u> and are <u><b>not tokens</b></u>.</p>
+    </details>   
+</li>
+      
+
+        <!-- hardquestions -->
+       <h1 id="sectionQuestionHard">Hard Question</h1>  
+
+
+       <li><span class="section-title">1. How does lexical analysis break code into tokens?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>The compiler uses a <u><b>lexer</b></u> to <u><b>scan code</b></u> and <u><b>divide it into tokens</b></u> for parsing.</p>
+    </details>   
+</li>
+
+<li><span class="section-title">2. What happens if two tokens are written without whitespace?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>They may form an <u><b>invalid token</b></u>.</p>
+        <p>
+        intnum = 5; // Error: 'intnum' not recognized as 'int' + identifier
+        </p>
+    </details>   
+</li>
+
+<li><span class="section-title">3. Why are Unicode characters allowed in identifiers?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>Java supports <u><b>Unicode</b></u>, so <u><b>identifiers can include characters beyond English</b></u>.</p>
+        <p>
+        int π = 3;  <br>
+        System.out.println(π);
+        </p>
+    </details>   
+</li>
+
+<li><span class="section-title">4. What is the difference between literals and constants?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>Literals</b></u> are <u><b>values written directly in code</b></u>.</p>
+        <p><u><b>Constants</b></u> are <u><b>variables declared with final</b></u>.</p>
+        <p>
+        final int MAX = 100;  // <u><b>constant</b></u><br>
+        int x = 100;          // <u><b>literal</b></u>
+        </p>
+    </details>   
+</li>
+
+<li><span class="section-title">5. How does Java handle token ambiguity?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>Through <u><b>longest match rule</b></u>: the compiler always takes the <u><b>longest valid token</b></u>.</p>
+        <p>
+        int a=5;////b  <br>
+        // Compiler reads '//' as start of comment, ignores '//' and 'b'
+        </p>
+    </details>   
+</li>
+
+<li><span class="section-title">6. How do operator tokens impact precedence?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>Operator tokens</b></u> have different <u><b>precedence levels</b></u>, which affect <u><b>evaluation order</b></u>.</p>
+        <p>
+        int result = 10 + 5 * 2; // '*' executes before '+' 
+        </p>
+    </details>   
+</li>
+
+<li><span class="section-title">7. Why are punctuators critical in Java syntax?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>Punctuators</b></u> define <u><b>program structure</b></u>, such as method blocks and parameter lists.</p>
+        <p>
+        public void greet(String name) {  <br>
+            System.out.println("Hello " + name);  <br>   
+        }
+        </p>
+    </details>   
+</li>
+
+<li><span class="section-title">8. Can we create custom tokens in Java?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>No. <u><b>Tokens are fixed by the language grammar</b></u>. Developers can only define <u><b>identifiers</b></u>.</p>
+    </details>   
+</li>
+
+<li><span class="section-title">9. What is the significance of whitespace in parsing?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>Whitespace</b></u> helps <u><b>separate tokens</b></u> but is <u><b>discarded after tokenization</b></u>.</p>
+    </details>   
+</li>
+
+<li><span class="section-title">10. How do tokens help in compiler error messages?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>Errors often mention the <u><b>unexpected token</b></u>, guiding developers to <u><b>fix syntax</b></u>.</p>
+        <p>
+        System.out.println("Hi")  <br>
+        // Error: ';' expected (missing punctuator token)
+        </p>
+    </details>   
+</li>
+
+
+
+
+     
+
+
+
+  </ul>
+  
+<script>                                                                         
 
 
 
@@ -3208,7 +3911,7 @@ java -agentlib:jdwp,transport=dt_socket,server=y,suspend=y,address=*:5005 -jar a
   function applyZoom() {
     const images = document.querySelectorAll('.zoom-target');
     images.forEach(img => {
-      img.style.width = widthPercent + '%';
+      img.style.width = widthPercent + '%';   
     });
   }
 
@@ -4662,6 +5365,315 @@ const questions = [
         "question": "Advanced: What about calling main in embedded or agent scenarios (jvmti, instrumentation)?",
         "answer": "Tools and agents can instrument or load classes before main runs (via premain / agentmain). Agents can modify bytecode or set up environment so main runs under instrumentation. This is how profilers, APMs, or test coverage tools hook into application startup."
     },
+
+
+    //comments  
+
+    {
+    question: "What is a comment in Java?",
+    answer: "A comment is a piece of text in Java code that is ignored by the compiler and is meant for human understanding. Example: // This is a single-line comment"
+},
+
+{
+    question: "What are the three types of comments in Java?",
+    answer: "1. Single-line comment (//) 2. Multi-line comment (/* ... */) 3. Documentation comment (/** ... */)"
+},
+
+{
+    question: "How do you write a single-line comment?",
+    answer: "By using two slashes (//). Everything after // on that line is ignored. Example: // Print welcome message"
+},
+
+{
+    question: "How do you write a multi-line comment?",
+    answer: "By wrapping text between /* and */. Example: /* This is a multi-line comment */"
+},
+
+{
+    question: "What is a documentation comment in Java?",
+    answer: "A documentation comment starts with /** and is used to generate API documentation with Javadoc."
+},
+
+{
+    question: "Do comments affect program execution?",
+    answer: "No. Comments are ignored by the compiler and do not affect execution."
+},
+
+{
+    question: "Can you place comments inside code statements?",
+    answer: "Yes, but they should not break the syntax. Example: System.out.println(/* inline comment */ \"Hello\");"
+},
+
+{
+    question: "Can you nest comments in Java?",
+    answer: "No. Nested comments are not allowed. Example of invalid usage: /* Outer /* Inner */ Comment */"
+},
+
+{
+    question: "Which comment type is most often used for short explanations?",
+    answer: "Single-line comments (//) are best for short notes. Example: // Adding two numbers"
+},
+
+{
+    question: "What tool uses documentation comments?",
+    answer: "The Javadoc tool processes documentation comments to generate HTML documentation."
+},
+
+{
+    question: "Why are comments important in programming?",
+    answer: "They improve readability, help in maintenance, and provide context for other developers."
+},
+
+{
+    question: "How does Javadoc differ from normal comments?",
+    answer: "Javadoc (/** ... */) can generate API documentation, while normal comments (// or /* */) are only for code readability."
+},
+
+{
+    question: "Can we use comments to temporarily disable code?",
+    answer: "Yes, by commenting out code during debugging."
+},
+
+{
+    question: "What is a common misuse of comments?",
+    answer: "Writing obvious comments that do not add value. Example: // Declare an integer variable (bad) vs // Stores user age in years (good)"
+},
+
+{
+    question: "How can comments improve teamwork in coding?",
+    answer: "They provide context so other developers can understand logic quickly without re-analyzing code."
+},
+
+{
+    question: "Can documentation comments include HTML tags?",
+    answer: "Yes, basic HTML tags like <b>, <i>, <p> are supported in documentation comments."
+},
+
+{
+    question: "How can you generate Javadoc for a package?",
+    answer: "By running the javadoc command on the package. Example: javadoc -d docs mypackage/*.java"
+},
+
+{
+    question: "What is the performance impact of comments?",
+    answer: "None. Comments are removed during compilation."
+},
+
+{
+    question: "Why should you avoid excessive comments?",
+    answer: "Too many comments can clutter code and reduce readability. Better to write self-explanatory code."
+},
+
+{
+    question: "Can comments explain algorithm complexity?",
+    answer: "Yes, good practice is to document time/space complexity. Example: // O(n) time complexity"
+},
+
+{
+    question: "How are comments treated in Java bytecode?",
+    answer: "Comments are completely removed by the compiler and do not appear in the bytecode."
+},
+
+{
+    question: "How can poorly written comments harm software projects?",
+    answer: "They can mislead if outdated, cause confusion, and increase maintenance cost."
+},
+
+{
+    question: "Should comments be used instead of good variable names?",
+    answer: "No. Prefer self-explanatory code over relying on comments."
+},
+
+{
+    question: "What are annotation-based alternatives to comments?",
+    answer: "Java provides annotations (@Override, @Deprecated, @FunctionalInterface) which are compiler-recognized and often better than comments."
+},
+
+{
+    question: "How do documentation comments support APIs?",
+    answer: "They generate standardized documentation that external developers can use without reading the source code."
+},
+
+{
+    question: "How should you document exceptions in Java?",
+    answer: "By using @throws or @exception in Javadoc."
+},
+
+{
+    question: "Why should comments be updated with code changes?",
+    answer: "Outdated comments are worse than no comments because they provide false information."
+},
+
+{
+    question: "How can Javadoc tags improve maintainability?",
+    answer: "Tags like @param, @return, @see create structured documentation, making APIs easier to use."
+},
+
+{
+    question: "How do companies enforce comment quality?",
+    answer: "Through code reviews, linting tools (e.g., Checkstyle, SonarQube), and documentation guidelines."
+},
+
+{
+    question: "What is the difference between comments and logging?",
+    answer: "Comments are compile-time only, ignored by JVM; logging produces runtime messages used for debugging/monitoring."
+},   
+
+//tokens   
+
+{
+    question: "What are Java tokens?",
+    answer: "Tokens are the smallest units of a Java program that the compiler can understand. Examples: keywords, identifiers, operators, literals, punctuators."
+},
+
+{
+    question: "What are the main types of tokens in Java?",
+    answer: "Keywords, Identifiers, Literals, Operators, Punctuators, and Whitespace."
+},
+
+{
+    question: "What is a keyword token?",
+    answer: "A keyword is a reserved word with a special meaning in Java. Example: 'public', 'class'."
+},
+
+{
+    question: "What is an identifier token?",
+    answer: "Identifiers are names given to variables, classes, and methods. Example: 'studentAge'."
+},
+
+{
+    question: "What are literal tokens?",
+    answer: "Literals are constant values like numbers, characters, or strings. Example: 100, \"Java\"."
+},
+
+{
+    question: "What are operator tokens?",
+    answer: "Operators perform operations on variables or values. Example: '+' in 'a + b'."
+},
+
+{
+    question: "What are punctuator tokens?",
+    answer: "Punctuators are symbols that organize program structure like ';', '{}', '()'."
+},
+
+{
+    question: "Why is whitespace considered a token?",
+    answer: "Whitespace separates tokens but is ignored by the compiler beyond separation."
+},
+
+{
+    question: "Can we use keywords as identifiers?",
+    answer: "No. Keywords cannot be used as variable names."
+},
+
+{
+    question: "What happens if we forget a semicolon?",
+    answer: "Punctuators like semicolons mark statement end. Missing them causes compilation errors."
+},
+
+{
+    question: "How does the Java compiler use tokens?",
+    answer: "The compiler breaks code into tokens during lexical analysis, making it easier to parse."
+},
+
+{
+    question: "What is the difference between identifiers and keywords?",
+    answer: "Identifiers are user-defined names. Keywords are reserved words with predefined meaning."
+},
+
+{
+    question: "Can identifiers start with digits?",
+    answer: "No. Identifiers must start with a letter, underscore, or dollar sign."
+},
+
+{
+    question: "What are escape sequence literals?",
+    answer: "Special literal tokens representing characters like newline '\\n' or tab '\\t'."
+},
+
+{
+    question: "How do operators differ from punctuators?",
+    answer: "Operators perform actions. Punctuators define structure."
+},
+
+{
+    question: "Are string literals mutable?",
+    answer: "No. String literals are stored in the string pool and are immutable."
+},
+
+{
+    question: "Can whitespace be placed anywhere?",
+    answer: "Whitespace can appear between tokens but not inside tokens."
+},
+
+{
+    question: "What are boolean literals in Java?",
+    answer: "Boolean literals are only true and false."
+},
+
+{
+    question: "Why is null considered a literal?",
+    answer: "Null represents the absence of value and is a literal in Java."
+},
+
+{
+    question: "How do comments relate to tokens?",
+    answer: "Comments are ignored by the compiler and are not tokens."
+},
+
+{
+    question: "How does lexical analysis break code into tokens?",
+    answer: "The compiler uses a lexer to scan code and divide it into tokens for parsing."
+},
+
+{
+    question: "What happens if two tokens are written without whitespace?",
+    answer: "They may form an invalid token. Example: 'intnum = 5;' is invalid."
+},
+
+{
+    question: "Why are Unicode characters allowed in identifiers?",
+    answer: "Java supports Unicode, so identifiers can include characters beyond English."
+},
+
+{
+    question: "What is the difference between literals and constants?",
+    answer: "Literals are values written directly in code. Constants are variables declared with 'final'."
+},
+
+{
+    question: "How does Java handle token ambiguity?",
+    answer: "Through the longest match rule: the compiler always takes the longest valid token."
+},
+
+{
+    question: "How do operator tokens impact precedence?",
+    answer: "Operator tokens have different precedence levels, which affect evaluation order."
+},
+
+{
+    question: "Why are punctuators critical in Java syntax?",
+    answer: "They define program structure, such as method blocks and parameter lists."
+},
+
+{
+    question: "Can we create custom tokens in Java?",
+    answer: "No. Tokens are fixed by the language grammar. Developers can only define identifiers."
+},
+
+{
+    question: "What is the significance of whitespace in parsing?",
+    answer: "Whitespace helps separate tokens but is discarded after tokenization."
+},
+
+{
+    question: "How do tokens help in compiler error messages?",
+    answer: "Errors often mention the unexpected token, guiding developers to fix syntax."
+},
+
+
+
+
 
 
 
