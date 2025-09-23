@@ -576,6 +576,8 @@ figcaption {
                  <a href="#main_method">Main Method</a> 
                  <a href="#comments">Comments</a> 
                   <a href="#tokens">Tokens</a> 
+                   <a href="#variables">Variables</a> 
+                    <a href="#data_types">Data Types</a> 
 
             
 
@@ -3875,15 +3877,818 @@ for(int i = 0; i < n; i++) {
         </p>
     </details>   
 </li>
+</ul>   
+   
+
+<!-- /////////////////////////////////////////////////////////////////// -->
+ <!-- Variables -->
+
+     <h1 id="variables"  style="color: rgb(164, 118, 233); font-size: 40px;">Variables</h1> 
+
+  <ul>
+        
+    <li>
+  <span class="section-title">Notes?</span>
+  <details>
+    <summary>Check Notes</summary>
+    <p>Here is the explanation image for better understanding:</p>
+
+    <div class="image-container" id="imageContainer">
+      <img class="zoom-target" src="tokens/tokpg1.jpg" alt="Note Image"> 
+        <img class="zoom-target" src="tokens/tokpg2.jpg" alt="Note Image">  
+         <img class="zoom-target" src="tokens/tokpg3.jpg" alt="Note Image"> 
+        <img class="zoom-target" src="tokens/tokpg4.jpg" alt="Note Image">  
+         <img class="zoom-target" src="tokens/tokpg5.jpg" alt="Note Image"> 
+        <img class="zoom-target" src="tokens/tokpg6.jpg" alt="Note Image">  
+         <img class="zoom-target" src="tokens/tokpg7.jpg" alt="Note Image">   
+        
+    </div>
+
+    <figcaption>Figure: Concept Illustration</figcaption>
+
+    <div class="zoom-buttons">
+      <button onclick="zoomOut()">Zoom Out</button>
+      <button onclick="zoomIn()">Zoom In</button>
+    </div>
+  </details>
+</li>
+
+  <h1 id="sectionQuestionEasy">Easy Question</h1>  
+    
+  <li><span class="section-title">1. What is a variable in Java?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>A <u><b>variable</b></u> is like a <u><b>container</b></u> that stores data in memory, which can be used and updated during program execution.</p>
+        <p>👉 <u><b>Acts as a name</b></u> for a memory location.</p>
+        <p>👉 Can hold <u><b>different types of data</b></u> (numbers, text, etc.).</p>
+        <p>Example:<br>
+        int age = 25;  // variable storing integer<br>
+        String name = "Rahul";  // variable storing text</p>
+    </details>
+</li>
+
+<li><span class="section-title">2. What are the types of variables in Java?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>There are two main categories:</p>
+        <p>👉 <u><b>Primitive variables</b></u> → store simple values (e.g., int, char, boolean).</p>
+        <p>👉 <u><b>Reference variables</b></u> → store memory addresses of objects (e.g., String, arrays).</p>
+    </details>
+</li>
+
+<li><span class="section-title">3. How do you declare a variable in Java?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>Declaration</b></u> = specifying type + name.</p>
+        <p>int number;   // declaration only<br>
+        number = 10;  // initialization</p>
+    </details>
+</li>
+
+<li><span class="section-title">4. What is initialization?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>Initialization</b></u> means giving an initial value to a variable when declared.</p>
+        <p>double salary = 45000.75;</p>
+    </details>
+</li>
+
+<li><span class="section-title">5. Can you change the value of a variable?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>Yes, if it is <u><b>not declared final</b></u>.</p>
+        <p>int x = 5;<br>
+        x = 10;  // updated</p>
+    </details>
+</li>
+
+<li><span class="section-title">6. What are primitive data types in Java?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>Java has <u><b>8 primitive data types</b></u>:</p>
+        <p>👉 byte, short, int, long</p>
+        <p>👉 float, double</p>
+        <p>👉 char</p>
+        <p>👉 boolean</p>
+    </details>
+</li>
+
+<li><span class="section-title">7. What is the default value of a variable in Java?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>The <u><b>default value</b></u> depends on the type:</p>
+        <p>👉 int → 0</p>
+        <p>👉 boolean → false</p>
+        <p>👉 object reference → null</p>
+    </details>
+</li>
+
+<li><span class="section-title">8. What is a local variable?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>A <u><b>local variable</b></u> is declared inside a method and used only within it.</p>
+        <p>void display() {<br>
+           &nbsp;&nbsp;int localVar = 100;  // local variable<br>
+           &nbsp;&nbsp;System.out.println(localVar);<br>
+        }</p>
+    </details>
+</li>
+
+<li><span class="section-title">9. What is a class (static) variable?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>A <u><b>class variable</b></u> is declared with <u><b>static</b></u>, and is <u><b>shared among all objects</b></u>.</p>
+        <p>class Student {<br>
+           &nbsp;&nbsp;static int count = 0;  // class variable<br>
+        }</p>
+    </details>
+</li>
+
+<li><span class="section-title">10. What is an instance variable?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>An <u><b>instance variable</b></u> is declared inside a class but outside methods, and is <u><b>unique for each object</b></u>.</p>
+        <p>class Car {<br>
+           &nbsp;&nbsp;String color;  // instance variable<br>
+        }</p>
+    </details>
+</li>
+
+<li><span class="section-title">11. Can variables have the same name in different scopes?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>Yes, <u><b>local variables can shadow instance variables</b></u>.</p>
+        <p>class Test {<br>
+           &nbsp;&nbsp;int num = 10;<br>
+           &nbsp;&nbsp;void show() {<br>
+           &nbsp;&nbsp;&nbsp;&nbsp;int num = 20;<br>
+           &nbsp;&nbsp;&nbsp;&nbsp;System.out.println(num);  // prints 20<br>
+           &nbsp;&nbsp;}<br>
+        }</p>
+    </details>
+</li>
+
+<li><span class="section-title">12. Why do we need variables?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>Variables make programs <u><b>flexible</b></u>, <u><b>reusable</b></u>, and <u><b>readable</b></u>. Example: storing user input.</p>
+    </details>
+</li>
+
+<li><span class="section-title">13. What is a constant variable?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>A <u><b>constant variable</b></u> is declared with <u><b>final</b></u>, whose value <u><b>cannot change</b></u>.</p>
+        <p>final double PI = 3.14159;</p>
+    </details>
+</li>
+
+<li><span class="section-title">14. Can you declare multiple variables in one line?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>Yes, you can declare <u><b>multiple variables in one line</b></u>.</p>
+        <p>int a = 1, b = 2, c = 3;</p>
+    </details>
+</li>
+
+<li><span class="section-title">15. What is the difference between primitive and reference variables?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>👉 <u><b>Primitive</b></u> → stores actual value.</p>
+        <p>👉 <u><b>Reference</b></u> → stores memory address of an object.</p>
+        <p>int x = 10;   // primitive<br>
+        String s = "Hello";  // reference</p>
+    </details>
+</li>
+
+    <!-- medium questions -->
+        <h1 id="sectionQuestionMedium">Medium Question</h1>
+
+        <li><span class="section-title">1. What is the scope of a variable?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>Scope</b></u> = region of the program where the variable is accessible.</p>
+        <p>👉 <u><b>Local scope</b></u> → inside method</p>
+        <p>👉 <u><b>Instance scope</b></u> → inside object</p>
+        <p>👉 <u><b>Class scope</b></u> → shared with all objects</p>
+    </details>
+</li>
+
+<li><span class="section-title">2. What is variable lifetime in Java?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>Variable lifetime</b></u> = time during which the variable exists in memory.</p>
+        <p>👉 <u><b>Local variables</b></u> → exist till method ends.</p>
+        <p>👉 <u><b>Instance variables</b></u> → exist till object is destroyed.</p>
+        <p>👉 <u><b>Static variables</b></u> → exist till program ends.</p>
+    </details>
+</li>
+
+<li><span class="section-title">3. What happens if you use an uninitialized local variable?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>It causes a <u><b>compiler error</b></u>. Local variables must be <u><b>initialized before use</b></u>.</p>
+        <p>int x;<br>
+        System.out.println(x);  // error</p>
+    </details>
+</li>
+
+<li><span class="section-title">4. What is type casting in Java?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>Type casting</b></u> = converting one type into another.</p>
+        <p>👉 <u><b>Implicit (widening)</b></u></p>
+        <p>👉 <u><b>Explicit (narrowing)</b></u></p>
+        <p>int x = 10;<br>
+        double y = x;       // implicit<br>
+        double d = 9.8;<br>
+        int z = (int) d;    // explicit</p>
+    </details>
+</li>
+
+<li><span class="section-title">5. What is type promotion in expressions?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>Java automatically <u><b>promotes smaller types</b></u> to <u><b>larger types</b></u> in operations.</p>
+        <p>byte a = 5, b = 10;<br>
+        int c = a + b;  // promoted to int</p>
+    </details>
+</li>
+
+<li><span class="section-title">6. What is a reference variable default value?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>The default value of a <u><b>reference variable</b></u> is <u><b>null</b></u> if not initialized.</p>
+    </details>
+</li>
+
+<li><span class="section-title">7. Can two variables have the same name in the same scope?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>No, it causes a <u><b>compilation error</b></u>.</p>
+    </details>
+</li>
+
+<li><span class="section-title">8. What is variable shadowing?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>Variable shadowing</b></u> happens when a <u><b>local variable hides</b></u> another variable with the same name.</p>
+    </details>
+</li>
+
+<li><span class="section-title">9. Why are static variables memory efficient?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>Because <u><b>static variables</b></u> are <u><b>stored once</b></u> in method area memory and <u><b>shared by all objects</b></u>.</p>
+    </details>
+</li>
+
+<li><span class="section-title">10. What is a transient variable?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>A <u><b>transient variable</b></u> is a variable that is <u><b>not stored during serialization</b></u>.</p>
+        <p>class Employee implements Serializable {<br>
+           &nbsp;&nbsp;transient int salary;<br>
+        }</p>
+    </details>
+</li>
+
+<li><span class="section-title">11. What is the difference between local and instance variables?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>👉 <u><b>Local variable</b></u> → inside method, temporary.</p>
+        <p>👉 <u><b>Instance variable</b></u> → inside object, permanent until object is destroyed.</p>
+    </details>
+</li>
+
+<li><span class="section-title">12. Can we declare variables without data type in Java?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>No, Java is <u><b>strongly typed</b></u>, so each variable must have a <u><b>data type</b></u>.</p>
+    </details>
+</li>
+
+<li><span class="section-title">13. What is the difference between final, static, and transient variables?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>👉 <u><b>final</b></u> → cannot change value.</p>
+        <p>👉 <u><b>static</b></u> → shared by all objects.</p>
+        <p>👉 <u><b>transient</b></u> → ignored in serialization.</p>
+    </details>
+</li>
+
+<li><span class="section-title">14. How do variables help in memory management?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>Variables allow <u><b>reusing memory locations</b></u> instead of hardcoding values everywhere, making programs <u><b>efficient</b></u>.</p>
+    </details>
+</li>
+
+<li><span class="section-title">15. What is the difference between instance variables and local variables in Java?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>Instance variables</b></u> are declared inside a class but outside methods, stored in <u><b>heap memory</b></u>, and have <u><b>default values</b></u>.</p>
+        <p><u><b>Local variables</b></u> are declared inside methods/blocks, stored in <u><b>stack memory</b></u>, and must be <u><b>explicitly initialized</b></u>.</p>
+    </details>   
+</li>
+
+       <!-- hardquestions -->
+       <h1 id="sectionQuestionHard">Hard Question</h1>  
+        
+       <li><span class="section-title">1. How does Java handle memory allocation for variables?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>Primitive variables</b></u> → stored in <u><b>stack</b></u>.</p>
+        <p><u><b>Reference variables</b></u> → stored in <u><b>stack</b></u>, but <u><b>objects</b></u> live in <u><b>heap</b></u>.</p>
+    </details>
+</li>
+
+<li><span class="section-title">2. What is the difference between stack and heap in variable storage?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>Stack</b></u> → stores <u><b>method calls</b></u> and <u><b>local variables</b></u>.</p>
+        <p><u><b>Heap</b></u> → stores <u><b>objects</b></u> and <u><b>instance variables</b></u>.</p>
+    </details>
+</li>
+
+<li><span class="section-title">3. Explain garbage collection and its relation to variables.</span>
+    <details>
+        <summary>Answer</summary>
+        <p>If no <u><b>reference variable</b></u> points to an object, Java’s <u><b>Garbage Collector</b></u> frees the memory.</p>
+    </details>
+</li>
+
+<li><span class="section-title">4. Can a variable name be the same as a Java keyword?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>No</b></u>, because <u><b>keywords</b></u> are reserved.</p>
+    </details>
+</li>
+
+<li><span class="section-title">5. What is the difference between static and dynamic memory allocation?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>Static</b></u> → fixed memory size at <u><b>compile time</b></u> (like primitive variables).</p>
+        <p><u><b>Dynamic</b></u> → allocated at <u><b>runtime</b></u> (like objects).</p>
+    </details>
+</li>
+
+<li><span class="section-title">6. How does variable shadowing affect program design?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>It can cause <u><b>confusion</b></u> and <u><b>bugs</b></u> because <u><b>local variables</b></u> hide <u><b>instance variables</b></u>. Best avoided.</p>
+    </details>
+</li>
+
+<li><span class="section-title">7. What are effectively final variables?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>Effectively final variables</b></u> are not declared final but never reassigned, often used in <u><b>lambda expressions</b></u>.</p>
+    </details>
+</li>
+
+<li><span class="section-title">8. What is the difference between mutable and immutable reference variables?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>Mutable</b></u> → object values can change (e.g., <u><b>ArrayList</b></u>).</p>
+        <p><u><b>Immutable</b></u> → object values cannot change (e.g., <u><b>String</b></u>).</p>
+    </details>
+</li>
+
+<li><span class="section-title">9. How does variable casting differ between primitives and objects?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>Primitive casting</b></u> → numeric conversion.</p>
+        <p><u><b>Object casting</b></u> → requires <u><b>inheritance</b></u> (upcasting & downcasting).</p>
+        <pre>Object obj = "Hello";  
+String s = (String) obj;  // downcasting</pre>
+    </details>
+</li>
+
+<li><span class="section-title">10. Can a static variable be local?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>No</b></u>, <u><b>static variables</b></u> are <u><b>class-level</b></u> and cannot exist inside a method.</p>
+    </details>
+</li>
+
+<li><span class="section-title">11. Explain memory leak due to variables in Java.</span>
+    <details>
+        <summary>Answer</summary>
+        <p>If <u><b>references</b></u> to unused objects are kept, <u><b>GC</b></u> cannot free them → <u><b>memory leak</b></u>.</p>
+    </details>
+</li>
+
+<li><span class="section-title">12. Can we change the type of a variable once declared?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>No</b></u>, Java is <u><b>strongly typed</b></u>; type is fixed at declaration.</p>
+    </details>
+</li>
+
+<li><span class="section-title">13. How do variables support thread-safety?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>By using <u><b>synchronized</b></u>, <u><b>volatile</b></u>, or <u><b>thread-local variables</b></u>, ensuring consistent data in <u><b>multi-threaded programs</b></u>.</p>
+    </details>
+</li>
+
+<li><span class="section-title">14. What happens when a variable goes out of scope?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>Its <u><b>memory</b></u> (if primitive or reference) is freed, but the <u><b>object</b></u> remains in <u><b>heap</b></u> until <u><b>GC</b></u> removes it.</p>
+    </details>
+</li>
+
+<li><span class="section-title">15. Why is proper variable naming important in large projects?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>Improves readability</b></u>.</p>
+        <p><u><b>Helps maintainability</b></u>.</p>
+        <p><u><b>Reduces errors</b></u> in team projects.</p>
+    </details>
+</li>
+
+</ul>
+
+<!-- ////////////////////////////////////////////////////////////////////////// -->
+ <!-- Datatypes -->
+
+  <h1 id="data_types"  style="color: rgb(164, 118, 233); font-size: 40px;">Data Types</h1> 
+
+  <ul>
+        
+    <li>
+  <span class="section-title">Notes?</span>
+  <details>
+    <summary>Check Notes</summary>
+    <p>Here is the explanation image for better understanding:</p>
+
+    <div class="image-container" id="imageContainer">
+      <img class="zoom-target" src="tokens/tokpg1.jpg" alt="Note Image"> 
+        <img class="zoom-target" src="tokens/tokpg2.jpg" alt="Note Image">  
+         <img class="zoom-target" src="tokens/tokpg3.jpg" alt="Note Image"> 
+        <img class="zoom-target" src="tokens/tokpg4.jpg" alt="Note Image">  
+         <img class="zoom-target" src="tokens/tokpg5.jpg" alt="Note Image"> 
+        <img class="zoom-target" src="tokens/tokpg6.jpg" alt="Note Image">  
+         <img class="zoom-target" src="tokens/tokpg7.jpg" alt="Note Image">   
+        
+    </div>
+
+    <figcaption>Figure: Concept Illustration</figcaption>
+
+    <div class="zoom-buttons">
+      <button onclick="zoomOut()">Zoom Out</button>
+      <button onclick="zoomIn()">Zoom In</button>
+    </div>
+  </details>
+</li>
+
+  <h1 id="sectionQuestionEasy">Easy Question</h1>  
+      
+  <li><span class="section-title">1. What is the size of an int in Java?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>4 bytes</b></u> (<u><b>32 bits</b></u>).</p>
+    </details>
+</li>
+
+<li><span class="section-title">2. Which primitive type is used to store true or false?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>boolean</b></u>.</p>
+    </details>
+</li>
+
+<li><span class="section-title">3. What keyword is used to declare a floating-point number with single precision?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>float</b></u>.</p>
+    </details>
+</li>
+
+<li><span class="section-title">4. Can char store Unicode characters?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>Yes</b></u>, it supports <u><b>2-byte Unicode characters</b></u>.</p>
+    </details>
+</li>
+
+<li><span class="section-title">5. Default value of a boolean variable?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>false</b></u>.</p>
+    </details>
+</li>
+
+<li><span class="section-title">6. Which data type is best for storing 10-digit mobile numbers?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>long</b></u>.</p>
+    </details>
+</li>
+
+<li><span class="section-title">7. What is the range of byte?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>-128</b></u> to <u><b>127</b></u>.</p>
+    </details>
+</li>
+
+<li><span class="section-title">8. Is String a primitive type?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>No</b></u>, it is a <u><b>reference type</b></u>.</p>
+    </details>
+</li>
+
+<li><span class="section-title">9. Which type consumes more memory, float or double?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>double</b></u> (<u><b>8 bytes</b></u>) vs <u><b>float</b></u> (<u><b>4 bytes</b></u>).</p>
+    </details>
+</li>
+
+<li><span class="section-title">10. What is the default value of a String reference?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>null</b></u>.</p>
+    </details>
+</li>
+
+<li><span class="section-title">11. Which primitive is ideal for age values?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>int</b></u>.</p>
+    </details>
+</li>
+
+<li><span class="section-title">12. What is the default value of int?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>0</b></u>.</p>
+    </details>
+</li>
+
+<li><span class="section-title">13. Can boolean be converted to an integer?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>No</b></u>, not directly.</p>
+    </details>
+</li>
+
+<li><span class="section-title">14. What suffix must be used for a long literal?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>L</b></u> (uppercase preferred).</p>
+    </details>
+</li>
+
+<li><span class="section-title">15. Which primitive is the fastest to process?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>int</b></u> (most optimized by JVM).</p>
+    </details>
+</li>
+
+       <!-- medium questions -->
+        <h1 id="sectionQuestionMedium">Medium Question</h1>
+
+        <li><span class="section-title">1. Explain difference between float and double.</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>float</b></u> → 4 bytes, ~<u><b>7 digits precision</b></u><br>
+           <u><b>double</b></u> → 8 bytes, ~<u><b>15 digits precision</b></u></p>
+    </details>
+</li>
+
+<li><span class="section-title">2. Why is String immutable in Java?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>For <u><b>security</b></u>, <u><b>caching</b></u>, and <u><b>thread safety</b></u>.</p>
+    </details>
+</li>
+
+<li><span class="section-title">3. How are arrays stored in memory?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>The <u><b>array variable</b></u> holds a reference, actual <u><b>elements</b></u> are stored in the <u><b>heap</b></u>.</p>
+    </details>
+</li>
+
+<li><span class="section-title">4. Difference between primitive and reference types?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>Primitives</b></u> → store actual values.<br>
+           <u><b>References</b></u> → store memory addresses.</p>
+    </details>
+</li>
+
+<li><span class="section-title">5. Can null be assigned to primitive variables?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>No</b></u>, only <u><b>reference types</b></u> can hold <u><b>null</b></u>.</p>
+    </details>
+</li>
+
+<li><span class="section-title">6. How does type promotion work in arithmetic?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>Smaller types (<u><b>byte</b></u>, <u><b>short</b></u>, <u><b>char</b></u>) are <u><b>promoted to int</b></u>.</p>
+    </details>
+</li>
+
+<li><span class="section-title">7. Example of widening conversion?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>int x = 10;</b></u> <br>
+           <u><b>double y = x;</b></u></p>
+    </details>
+</li>
+
+<li><span class="section-title">8. Why is boolean size not strictly defined in Java?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>It is <u><b>JVM implementation dependent</b></u>.</p>
+    </details>
+</li>
+
+<li><span class="section-title">9. Can char store numbers?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>Yes</b></u>, it stores <u><b>Unicode numeric values</b></u>.</p>
+    </details>
+</li>
+
+<li><span class="section-title">10. What happens if you assign a floating literal without suffix?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>It becomes <u><b>double</b></u> by default.</p>
+    </details>
+</li>
+
+<li><span class="section-title">11. Which is faster, primitive int or wrapper Integer?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>Primitive int</b></u> is faster.</p>
+    </details>
+</li>
+
+<li><span class="section-title">12. Why does Java prefer int over byte for arithmetic?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>Because JVM <u><b>optimizes int operations</b></u>.</p>
+    </details>
+</li>
+
+<li><span class="section-title">13. Can arrays store both primitives and objects?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>Yes</b></u>.</p>
+    </details>
+</li>
+
+<li><span class="section-title">14. Difference between == and .equals() with reference types?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>==</b></u> → compares memory addresses.<br>
+           <u><b>.equals()</b></u> → compares contents.</p>
+    </details>
+</li>
+
+<li><span class="section-title">15. What is type casting in Java and what are its types?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>Type casting</b></u> is converting one data type into another.</p>
+        <p>It has two types:  
+        <br>1. <u><b>Widening (Implicit)</b></u> → smaller type to larger type (e.g., int → double).  
+        <br>2. <u><b>Narrowing (Explicit)</b></u> → larger type to smaller type (e.g., double → int).</p>
+    </details>   
+</li>
+
+  <!-- hardquestions -->
+       <h1 id="sectionQuestionHard">Hard Question</h1>  
+
+       <li><span class="section-title">1. Explain autoboxing and unboxing in Java with example.</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>Autoboxing</b></u> → automatic conversion of primitive to wrapper.<br>
+           <u><b>Unboxing</b></u> → automatic conversion of wrapper to primitive.</p>
+        <p>Example:<br>
+           <u><b>Integer num = 10;</b></u> // autoboxing<br>
+           <u><b>int x = num;</b></u> // unboxing</p>
+    </details>
+</li>
+
+<li><span class="section-title">2. How does Java handle integer overflow?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>It <u><b>wraps around</b></u> (no error).<br>
+           Example: <u><b>int x = Integer.MAX_VALUE + 1;</b></u></p>
+    </details>
+</li>
+
+<li><span class="section-title">3. Why is double preferred over float in financial apps?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>Because <u><b>double</b></u> has <u><b>higher precision</b></u>, reducing rounding errors.</p>
+    </details>
+</li>
+
+<li><span class="section-title">4. Explain memory difference between stack and heap for primitives vs references.</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>Primitives</b></u> → stored in <u><b>stack</b></u>.<br>
+           <u><b>References</b></u> → stack holds address, <u><b>object in heap</b></u>.</p>
+    </details>
+</li>
+
+<li><span class="section-title">5. Can two different reference variables point to the same object?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>Yes</b></u>, they can reference the same memory address.</p>
+    </details>
+</li>
+
+<li><span class="section-title">6. Why is String pool used in Java?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>To <u><b>save memory</b></u> by <u><b>reusing string literals</b></u>.</p>
+    </details>
+</li>
+
+<li><span class="section-title">7. What is the difference between StringBuilder and String?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>String</b></u> → immutable.<br>
+           <u><b>StringBuilder</b></u> → mutable.</p>
+    </details>
+</li>
+
+<li><span class="section-title">8. How does NaN behave in floating-point calculations?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>NaN propagates</b></u> through calculations.<br>
+           Example: <u><b>NaN + 5 = NaN</b></u></p>
+    </details>
+</li>
+
+<li><span class="section-title">9. What is the default value of an uninitialized local variable?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>No default</b></u>; must be explicitly initialized.</p>
+    </details>
+</li>
+
+<li><span class="section-title">10. Can arrays be covariant in Java?</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>Yes</b></u>, but it can cause <u><b>ArrayStoreException</b></u>.</p>
+    </details>
+</li>
+
+<li><span class="section-title">11. Why is char 2 bytes in Java instead of 1?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>To support <u><b>Unicode</b></u> (global character set).</p>
+    </details>
+</li>
+
+<li><span class="section-title">12. What is precision loss in casting? Give example.</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>Narrowing conversion</b></u> leads to data loss.</p>
+        <p>Example:<br>
+           <u><b>double d = 9.87;</b></u><br>
+           <u><b>int i = (int) d;</b></u> // i = 9</p>
+    </details>
+</li>
+
+<li><span class="section-title">13. How are wrapper classes useful in collections?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>Because <u><b>collections work with objects</b></u>, primitives need <u><b>wrapper classes</b></u>.</p>
+    </details>
+</li>
+
+<li><span class="section-title">14. Explain transient keyword with data types.</span>
+    <details>
+        <summary>Answer</summary>
+        <p><u><b>transient</b></u> → prevents a variable from being <u><b>serialized</b></u>.</p>
+    </details>
+</li>
+
+<li><span class="section-title">15. Why doesn’t Java allow multiple inheritance of classes, but allows it with interfaces?</span>
+    <details>
+        <summary>Answer</summary>
+        <p>To avoid <u><b>ambiguity</b></u> in data members (<u><b>diamond problem</b></u>),<br>
+           but <u><b>interfaces</b></u> support multiple inheritance safely.</p>
+    </details>
+</li>
 
 
 
 
-     
-
-
-
-  </ul>
   
 <script>                                                                         
 
@@ -5670,6 +6475,367 @@ const questions = [
     question: "How do tokens help in compiler error messages?",
     answer: "Errors often mention the unexpected token, guiding developers to fix syntax."
 },
+
+// ///////////////////////////////////////////////////////////////
+// Variables
+
+{
+    "question": "What is a variable in Java?",
+    "answer": "A variable is a container that stores data in memory, which can be used and updated during program execution. Acts as a name for a memory location and can hold different types of data like numbers or text."
+},
+{
+    "question": "What are the types of variables in Java?",
+    "answer": "Two main categories: Primitive variables store simple values like int, char, boolean; Reference variables store memory addresses of objects like String and arrays."
+},
+{
+    "question": "How do you declare a variable in Java?",
+    "answer": "Declaration involves specifying the type and name, e.g., int number; number = 10;"
+},
+{
+    "question": "What is initialization?",
+    "answer": "Initialization means giving an initial value to a variable when declared, e.g., double salary = 45000.75;"
+},
+{
+    "question": "Can you change the value of a variable?",
+    "answer": "Yes, if it is not declared final, e.g., int x = 5; x = 10;"
+},
+{
+    "question": "What are primitive data types in Java?",
+    "answer": "Java has 8 primitive types: byte, short, int, long, float, double, char, boolean."
+},
+{
+    "question": "What is the default value of a variable in Java?",
+    "answer": "Depends on the type: int → 0, boolean → false, object reference → null."
+},
+{
+    "question": "What is a local variable?",
+    "answer": "Declared inside a method and used only within it."
+},
+{
+    "question": "What is a class (static) variable?",
+    "answer": "Declared with static and shared among all objects."
+},
+{
+    "question": "What is an instance variable?",
+    "answer": "Declared inside a class but outside methods; unique for each object."
+},
+{
+    "question": "Can variables have the same name in different scopes?",
+    "answer": "Yes, local variables can shadow instance variables."
+},
+{
+    "question": "Why do we need variables?",
+    "answer": "They make programs flexible, reusable, and readable, e.g., for storing user input."
+},
+{
+    "question": "What is a constant variable?",
+    "answer": "A variable declared with final, whose value cannot change."
+},
+{
+    "question": "Can you declare multiple variables in one line?",
+    "answer": "Yes, e.g., int a = 1, b = 2, c = 3;"
+},
+{
+    "question": "What is the difference between primitive and reference variables?",
+    "answer": "Primitive variables store actual values; reference variables store memory addresses of objects."
+},
+{
+    "question": "What is the scope of a variable?",
+    "answer": "Scope is the region of the program where the variable is accessible: local scope inside method, instance scope inside object, class scope shared with all objects."
+},
+{
+    "question": "What is variable lifetime in Java?",
+    "answer": "Time during which the variable exists in memory: local variables exist until method ends, instance variables until object is destroyed, static variables until program ends."
+},
+{
+    "question": "What happens if you use an uninitialized local variable?",
+    "answer": "Compiler error; local variables must be initialized before use."
+},
+{
+    "question": "What is type casting in Java?",
+    "answer": "Converting one type into another. Implicit (widening) and explicit (narrowing)."
+},
+{
+    "question": "What is type promotion in expressions?",
+    "answer": "Java automatically promotes smaller types to larger types in operations, e.g., byte a = 5, b = 10; int c = a + b;"
+},
+{
+    "question": "What is a reference variable default value?",
+    "answer": "null if not initialized."
+},
+{
+    "question": "Can two variables have the same name in the same scope?",
+    "answer": "No, it causes a compilation error."
+},
+{
+    "question": "What is variable shadowing?",
+    "answer": "When a local variable hides another variable with the same name."
+},
+{
+    "question": "Why are static variables memory efficient?",
+    "answer": "They are stored once in method area memory and shared by all objects."
+},
+{
+    "question": "What is a transient variable?",
+    "answer": "A variable not stored during serialization."
+},
+{
+    "question": "What is the difference between local and instance variables?",
+    "answer": "Local variables are inside methods and temporary; instance variables are inside objects and exist until the object is destroyed."
+},
+{
+    "question": "Can we declare variables without data type in Java?",
+    "answer": "No, Java is strongly typed; each variable must have a data type."
+},
+{
+    "question": "What is the difference between final, static, and transient variables?",
+    "answer": "final → cannot change value; static → shared by all objects; transient → ignored during serialization."
+},
+{
+    "question": "How do variables help in memory management?",
+    "answer": "They allow reusing memory locations instead of hardcoding values everywhere, making programs efficient."
+},
+{
+    "question": "How does Java handle memory allocation for variables?",
+    "answer": "Primitive variables are stored in stack; reference variables have stack reference but objects live in heap."
+},
+{
+    "question": "What is the difference between stack and heap in variable storage?",
+    "answer": "Stack stores method calls and local variables; heap stores objects and instance variables."
+},
+{
+    "question": "Explain garbage collection and its relation to variables.",
+    "answer": "If no reference variable points to an object, Java’s Garbage Collector frees the memory."
+},
+{
+    "question": "Can a variable name be the same as a Java keyword?",
+    "answer": "No, because keywords are reserved."
+},
+{
+    "question": "What is the difference between static and dynamic memory allocation?",
+    "answer": "Static → fixed memory size at compile time (like primitives); Dynamic → allocated at runtime (like objects)."
+},
+{
+    "question": "How does variable shadowing affect program design?",
+    "answer": "It can cause confusion and bugs because local variables hide instance variables; best avoided."
+},
+{
+    "question": "What are effectively final variables?",
+    "answer": "Variables that are not declared final but never reassigned, often used in lambda expressions."
+},
+{
+    "question": "What is the difference between mutable and immutable reference variables?",
+    "answer": "Mutable objects can change values (e.g., ArrayList); immutable objects cannot change values (e.g., String)."
+},
+{
+    "question": "How does variable casting differ between primitives and objects?",
+    "answer": "Primitive casting is numeric conversion; object casting requires inheritance (upcasting & downcasting)."
+},
+{
+    "question": "Can a static variable be local?",
+    "answer": "No, static variables are class-level and cannot exist inside a method."
+},
+{
+    "question": "Explain memory leak due to variables in Java.",
+    "answer": "If references to unused objects are kept, Garbage Collector cannot free them → memory leak."
+},
+{
+    "question": "Can we change the type of a variable once declared?",
+    "answer": "No, Java is strongly typed; type is fixed at declaration."
+},
+{
+    "question": "How do variables support thread-safety?",
+    "answer": "Using synchronized, volatile, or thread-local variables ensures consistent data in multi-threaded programs."
+},
+{
+    "question": "What happens when a variable goes out of scope?",
+    "answer": "Its memory (if primitive or reference) is freed; objects remain in heap until Garbage Collector removes them."
+},
+{
+    "question": "Why is proper variable naming important in large projects?",
+    "answer": "Improves readability, helps maintainability, and reduces errors in team projects."
+},
+
+// /////////////////////////////////////////////
+// Datatypes
+
+{
+    "question": "What is the size of an int in Java?",
+    "answer": "4 bytes (32 bits)."
+},
+{
+    "question": "Which primitive type is used to store true or false?",
+    "answer": "boolean."
+},
+{
+    "question": "What keyword is used to declare a floating-point number with single precision?",
+    "answer": "float."
+},
+{
+    "question": "Can char store Unicode characters?",
+    "answer": "Yes, it supports 2-byte Unicode characters."
+},
+{
+    "question": "Default value of a boolean variable?",
+    "answer": "false."
+},
+{
+    "question": "Which data type is best for storing 10-digit mobile numbers?",
+    "answer": "long."
+},
+{
+    "question": "What is the range of byte?",
+    "answer": "-128 to 127."
+},
+{
+    "question": "Is String a primitive type?",
+    "answer": "No, it is a reference type."
+},
+{
+    "question": "Which type consumes more memory, float or double?",
+    "answer": "double (8 bytes vs 4 bytes)."
+},
+{
+    "question": "What is the default value of a String reference?",
+    "answer": "null."
+},
+{
+    "question": "Which primitive is ideal for age values?",
+    "answer": "int."
+},
+{
+    "question": "What is the default value of int?",
+    "answer": "0."
+},
+{
+    "question": "Can boolean be converted to an integer?",
+    "answer": "No, not directly."
+},
+{
+    "question": "What suffix must be used for a long literal?",
+    "answer": "L (uppercase preferred)."
+},
+{
+    "question": "Which primitive is the fastest to process?",
+    "answer": "int (most optimized by JVM)."
+},
+{
+    "question": "Explain difference between float and double.",
+    "answer": "float (4 bytes, 7 digits precision), double (8 bytes, 15 digits precision)."
+},
+{
+    "question": "Why is String immutable in Java?",
+    "answer": "For security, caching, and thread safety."
+},
+{
+    "question": "How are arrays stored in memory?",
+    "answer": "Array variable holds a reference; actual elements are stored in heap."
+},
+{
+    "question": "Difference between primitive and reference types?",
+    "answer": "Primitives store actual values; references store memory addresses."
+},
+{
+    "question": "Can null be assigned to primitive variables?",
+    "answer": "No, only reference types can hold null."
+},
+{
+    "question": "How does type promotion work in arithmetic?",
+    "answer": "Smaller types (byte, short, char) are promoted to int."
+},
+{
+    "question": "Example of widening conversion?",
+    "answer": "int x = 10; double y = x;"
+},
+{
+    "question": "Why is boolean size not strictly defined in Java?",
+    "answer": "It is JVM implementation dependent."
+},
+{
+    "question": "Can char store numbers?",
+    "answer": "Yes, it stores Unicode numeric values."
+},
+{
+    "question": "What happens if you assign a floating literal without suffix?",
+    "answer": "It becomes double by default."
+},
+{
+    "question": "Which is faster, primitive int or wrapper Integer?",
+    "answer": "Primitive int is faster."
+},
+{
+    "question": "Why does Java prefer int over byte for arithmetic?",
+    "answer": "Because JVM optimizes int operations."
+},
+{
+    "question": "Can arrays store both primitives and objects?",
+    "answer": "Yes."
+},
+{
+    "question": "Difference between == and .equals() with reference types?",
+    "answer": "== compares memory addresses; .equals() compares contents."
+},
+{
+    "question": "Explain autoboxing and unboxing in Java with example.",
+    "answer": "Automatic conversion between primitives and wrapper classes, e.g., Integer num = 10; int x = num;"
+},
+{
+    "question": "How does Java handle integer overflow?",
+    "answer": "It wraps around (no error), e.g., int x = Integer.MAX_VALUE + 1;"
+},
+{
+    "question": "Why is double preferred over float in financial apps?",
+    "answer": "Higher precision reduces rounding errors."
+},
+{
+    "question": "Explain memory difference between stack and heap for primitives vs references.",
+    "answer": "Primitives are stored in stack; references have stack address but objects live in heap."
+},
+{
+    "question": "Can two different reference variables point to the same object?",
+    "answer": "Yes, they can reference the same memory address."
+},
+{
+    "question": "Why is String pool used in Java?",
+    "answer": "To save memory by reusing string literals."
+},
+{
+    "question": "What is the difference between StringBuilder and String?",
+    "answer": "String is immutable; StringBuilder is mutable."
+},
+{
+    "question": "How does NaN behave in floating-point calculations?",
+    "answer": "It propagates through calculations, e.g., NaN + 5 = NaN."
+},
+{
+    "question": "What is the default value of an uninitialized local variable?",
+    "answer": "No default; must be explicitly initialized."
+},
+{
+    "question": "Can arrays be covariant in Java?",
+    "answer": "Yes, but it can cause ArrayStoreException."
+},
+{
+    "question": "Why is char 2 bytes in Java instead of 1?",
+    "answer": "To support Unicode (global character set)."
+},
+{
+    "question": "What is precision loss in casting? Give example.",
+    "answer": "Narrowing leads to data loss, e.g., double d = 9.87; int i = (int) d; // i = 9"
+},
+{
+    "question": "How are wrapper classes useful in collections?",
+    "answer": "Collections work with objects, so primitives need wrapper classes."
+},
+{
+    "question": "Explain transient keyword with data types.",
+    "answer": "Prevents a variable from being serialized."
+},
+{
+    "question": "Why doesn’t Java allow multiple inheritance of classes, but allows it with interfaces?",
+    "answer": "To avoid ambiguity in data members (diamond problem)."
+},
+
 
 
 
